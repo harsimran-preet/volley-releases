@@ -1,6 +1,6 @@
 # Volley for macOS
 
-Select their message. Press **⌥ Option + R**. Get your reply, in your voice, pasted right where your cursor was. Works in WhatsApp, Slack, LinkedIn, Gmail and any other app.
+Select their message. Press **⌥ Option + R**. Get your reply, in your voice, pasted right where your cursor was. Works in WhatsApp, Slack, LinkedIn, Gmail and any other app. Already wrote something yourself? Select it and press **⌥ Option + W** for a sharper version in its place.
 
 **[getvolley.vercel.app](https://getvolley.vercel.app)** · **[Download the latest Volley.dmg](https://github.com/harsimran-preet/volley-releases/releases/latest/download/Volley.dmg)** · macOS 13 or later (13.3 for local models) · Apple Silicon and Intel
 
@@ -10,7 +10,7 @@ Select their message. Press **⌥ Option + R**. Get your reply, in your voice, p
 2. Open Volley. This early build isn't notarized by Apple yet, so the first time macOS blocks it: go to **System Settings → Privacy & Security** and click **Open Anyway**.
 3. Allow **Accessibility** when the setup window asks. Volley needs it to read your selection and paste the reply.
 4. Choose where your replies are written:
-   - **A cloud model:** add an API key from [Anthropic](https://console.anthropic.com/), [Google AI Studio](https://aistudio.google.com/apikey) or [OpenAI](https://platform.openai.com/api-keys).
+   - **A cloud model:** add an API key from [Anthropic](https://console.anthropic.com/), [Google AI Studio](https://aistudio.google.com/apikey), [OpenAI](https://platform.openai.com/api-keys) or [OpenRouter](https://openrouter.ai/keys). With OpenRouter, one key covers models from many vendors, and your prompt passes through OpenRouter to a host of the model you pick.
    - **On this Mac:** no key. Pick a model and click **Download**. Replies are written on your Mac and the prompt never leaves it. Needs macOS 13.3 or later.
 
 ### Local models (On this Mac)
